@@ -98,7 +98,7 @@
     "cron": "^4.4.2",
     "dayjs": "^1.11.23",
     "dotenv": "^18.0.10",
-    "file-type": "^22.2.0",
+    "file-type": "^22.3.0",
     "fs-extra": "^11.4.1",
     "isomorphic-unfetch": "^4.0.2",
     "lodash-es": "^4.17.23",
