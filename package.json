@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
-    "@swc/core": "^1.16.20",
+    "@swc/core": "^1.16.22",
     "@types/better-sqlite3": "^9.6.0",
     "@types/debug": "^4.1.13",
     "@types/fs-extra": "^11.0.4",
