@@ -19,7 +19,7 @@ overrides:
   lodash-es: ^4.17.24
   tmp: ^0.2.4
   rollup: ^4.59.0
-  tar: ~8.0.5
+  tar: ~8.2.1
   minimatch@>=7: ^11.0.10
   undici: ^7.28.0
   glob: ^14.0.6
@@ -3700,8 +3700,8 @@ packages:
     resolution: {integrity: sha512-o3pS2zlG4gxr67GmFYBLlq+dM8gyRGUOvsrHclSkvtVtQbjV0s/+ZE8OpICbaj8clrX3tjeHngYGP7rweaBnuw==}
     engines: {node: '>=6'}
 
-  tar@8.0.5:
-    resolution: {integrity: sha512-iYroSHv/iVs5Bfy7uXCZVTye64oecqEETP3jvxksDcJlf8E3hreHYyhT+Qu7b+JgniditLaQbk4ZujNAnPEX9w==}
+  tar@8.2.3:
+    resolution: {integrity: sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==}
     engines: {node: '>=22'}
 
   temp-dir@3.0.0:
@@ -4613,7 +4613,7 @@ snapshots:
       node-fetch: 2.7.0
       nopt: 8.0.0
       semver: 7.8.6
-      tar: 8.0.5
+      tar: 8.2.3
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -7865,7 +7865,7 @@ snapshots:
       inherits: 2.0.4
       readable-stream: 3.6.2
 
-  tar@8.0.5: {}
+  tar@8.2.3: {}
 
   temp-dir@3.0.0: {}
 

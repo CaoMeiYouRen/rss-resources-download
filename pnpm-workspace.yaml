@@ -16,7 +16,7 @@ overrides:
   lodash-es: ^4.17.24
   tmp: ^0.2.4
   rollup: ^4.59.0
-  tar: ~8.0.5
+  tar: ~8.2.1
   minimatch@>=7: ^11.0.10
   undici: ^7.28.0
   glob: ^14.0.6
