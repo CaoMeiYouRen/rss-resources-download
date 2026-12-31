@@ -130,8 +130,8 @@ importers:
         specifier: ^26.6.12
         version: 26.6.12
       '@vercel/nft':
-        specifier: ^1.11.18
-        version: 1.11.18(rollup@4.62.2)(supports-color@7.2.0)
+        specifier: ^1.11.23
+        version: 1.11.23(rollup@4.62.2)(supports-color@7.2.0)
       commitizen:
         specifier: ^6.1.1
         version: 6.1.1(@types/node@26.6.12)
@@ -1201,8 +1201,8 @@ packages:
     resolution: {integrity: sha512-6fJ9MHWtK14C1DSkiMlHUSOmrVebL7150xZJBlJiL62jjhIA4JmOq6flwBgDxIdBKKdoiZRel+dfPD5MLfny3w==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@vercel/nft@1.11.18':
-    resolution: {integrity: sha512-JsdMFaGZeRKH5yuX5UnrAUimE875BrzZyn/uzlpn+ovDE/eAUXxcXsIP3ZXu13dTxyQaY3gYq29DyoNjduXWzA==}
+  '@vercel/nft@1.11.23':
+    resolution: {integrity: sha512-EO1PceB3+TCx/DC6hWkfLzBuFN+ng3WVxvCvO/TmbePYDoDOFw0/izN7gAoIeVikwTEsXA7dqRplsLdHfJ12Gw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -5035,7 +5035,7 @@ snapshots:
       '@typescript-eslint/types': 8.61.1
       eslint-visitor-keys: 5.0.1
 
-  '@vercel/nft@1.11.18(rollup@4.62.2)(supports-color@7.2.0)':
+  '@vercel/nft@1.11.23(rollup@4.62.2)(supports-color@7.2.0)':
     dependencies:
       '@mapbox/node-pre-gyp': 2.0.0(supports-color@7.2.0)
       '@rollup/pluginutils': 5.4.0(rollup@4.62.2)
