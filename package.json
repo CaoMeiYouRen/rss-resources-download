@@ -95,7 +95,7 @@
     "await-to-js": "^3.0.0",
     "better-bytes": "^1.2.6",
     "better-sqlite3": "^12.11.1",
-    "cron": "^4.4.2",
+    "cron": "^5.0.1",
     "dayjs": "^1.11.23",
     "dotenv": "^18.0.10",
     "file-type": "^22.3.0",
